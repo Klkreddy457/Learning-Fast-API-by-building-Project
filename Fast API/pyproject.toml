@@ -1,0 +1,17 @@
+[project]
+name = "fast-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiosqlite",
+    "fastapi>=0.120.4",
+    "fastapi-users",
+    "fastapi-users-db-sqlalchemy",
+    "imagekitio",
+    "python-dotenv",
+    "sqlalchemy>=2.0.44",
+    "streamlit>=1.51.0",
+    "uvicorn[standard]",
+]
